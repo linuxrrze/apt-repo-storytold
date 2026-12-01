@@ -314,27 +314,6 @@
   "sha256": "b9a4795a7c294bd266ad7e53d53d6f6761ac3d0207ee82d37b3c578463be8e4b",
   "size": 71411420
  },
- "storytold/craft-launcher/releases/download/v0.20.1/artcraft-launcher-0.20.1-linux-aarch64.deb": {
-  "control": "Package: artcraft-launcher\nVersion: 0.20.1-1\nSection: utils\nPriority: optional\nArchitecture: arm64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 34009\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
-  "md5": "18214de9f2922721c0dbff1a4473056a",
-  "sha1": "6bc79565d65ff7e75954498b9640971bd02446c9",
-  "sha256": "c4bf1a4dfb21712b7d080c2bc748a4f3ed34c2ab458f979de09b5fec062e224f",
-  "size": 17957986
- },
- "storytold/craft-launcher/releases/download/v0.20.1/artcraft-launcher-0.20.1-linux-riscv64.deb": {
-  "control": "Package: artcraft-launcher\nVersion: 0.20.1-1\nSection: utils\nPriority: optional\nArchitecture: riscv64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 33613\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
-  "md5": "a3c1a8c07b28509f67eaae68d9673b48",
-  "sha1": "225650e5df8f6cee7242b3d702bff939b0892946",
-  "sha256": "b3566886386b8fac4014d239446a8058e2fb9b67b0e0246b8c04c781640ac263",
-  "size": 18429746
- },
- "storytold/craft-launcher/releases/download/v0.20.1/artcraft-launcher-0.20.1-linux-x86_64.deb": {
-  "control": "Package: artcraft-launcher\nVersion: 0.20.1-1\nSection: utils\nPriority: optional\nArchitecture: amd64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 38193\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
-  "md5": "ed3d5e154bbc8b354021cd2b85f7e846",
-  "sha1": "63e8f8dd17d9dcda4fdde2c16262610afcbb66c6",
-  "sha256": "366ca6cf497257479de9e8aad723ce6319b00f54c0eb8dd41dad5f62feb83e01",
-  "size": 18647038
- },
  "storytold/craft-launcher/releases/download/v0.20.3/artcraft-launcher-0.20.3-linux-aarch64.deb": {
   "control": "Package: artcraft-launcher\nVersion: 0.20.3-1\nSection: utils\nPriority: optional\nArchitecture: arm64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 34186\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
   "md5": "eceb981cf87f0c5925b14919c4459039",
@@ -418,6 +397,27 @@
   "sha1": "76b8d22c1d06bcb54350ea3d821f44379745ce08",
   "sha256": "d04444debc5d2116b4f4ad76e985be0bbc5b01bf86b32c4b30cc03ea678559de",
   "size": 25733456
+ },
+ "storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-linux-aarch64.deb": {
+  "control": "Package: artcraft-launcher\nVersion: 0.20.7-1\nSection: utils\nPriority: optional\nArchitecture: arm64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 48516\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
+  "md5": "c5dedac6e0b9efb225ead6ad51abede7",
+  "sha1": "dc3d4dee19227ddf6c95d6f76ef0ba3a86132812",
+  "sha256": "5b7bba3f2a5a5bd29aaf1f129fa0888261f867453dbc9842f994541efd015e56",
+  "size": 24795188
+ },
+ "storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-linux-riscv64.deb": {
+  "control": "Package: artcraft-launcher\nVersion: 0.20.7-1\nSection: utils\nPriority: optional\nArchitecture: riscv64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 48775\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
+  "md5": "8b9b1f63fbb800691a24007eefab38c6",
+  "sha1": "12fc36eb4e4e08ecfdf8186da8eae7b40abf971d",
+  "sha256": "d5f57211550c62f53dd98ec9de9a30ceae2b4515dd315bf46d2a915f2d12bb9c",
+  "size": 25817418
+ },
+ "storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-linux-x86_64.deb": {
+  "control": "Package: artcraft-launcher\nVersion: 0.20.7-1\nSection: utils\nPriority: optional\nArchitecture: amd64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 55046\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
+  "md5": "da3dbfb8ea99919f31a2a8b47c2115e2",
+  "sha1": "b17c0511e124d139466106cb3e8eba20fe73021d",
+  "sha256": "091587854c1bf354e79a5fcb2c6b2426451d3e61d8f9522a05e1ed481d20268f",
+  "size": 25734282
  },
  "storytold/deckcraft/releases/download/v0.17.0/deckcraft-0.17.0-linux-aarch64.deb": {
   "control": "Package: deckcraft\nVersion: 0.17.0-1\nSection: editors\nPriority: optional\nArchitecture: arm64\nMaintainer: DeckCraft maintainers <deckcraft@storyteller.ai>\nInstalled-Size: 196456\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libasound2 | libasound2t64, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/deckcraft\nDescription: Open-source, native presentation app that works the way PowerPoint users\n expect. Themes, layouts, shapes, pictures, tables, charts, transitions and\n animations; opens and saves PowerPoint (.pptx) files; full-screen slide show\n with presenter view; GPU rendering (wgpu).\n Includes deckcraft-cli, a headless renderer and command runner.",
@@ -1259,27 +1259,6 @@
   "sha256": "55d66a14f1900404165cac3ca38587d78b88c4422ca5a872f2220c7115ce2287",
   "size": 22575954
  },
- "storytold/pdfcraft/releases/download/v0.20.0/pdfcraft-0.20.0-linux-aarch64.deb": {
-  "control": "Package: pdfcraft\nVersion: 0.20.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 215755\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
-  "md5": "c23d821cc03d45238602e7bab04a9151",
-  "sha1": "48be5dcd989af5a185cdec6360e8e5422186090e",
-  "sha256": "1b951276ccdabe836f9f5b4538df83abbf2abbaaff303d3ed64aac2ba19cec63",
-  "size": 117211982
- },
- "storytold/pdfcraft/releases/download/v0.20.0/pdfcraft-0.20.0-linux-riscv64.deb": {
-  "control": "Package: pdfcraft\nVersion: 0.20.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 212439\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
-  "md5": "7ba41064bf40da694f02d3372cc7db10",
-  "sha1": "21e979a0f2478a261cf33618a1b72c7c22c86edf",
-  "sha256": "48a68b7067a700a39cf3c8fb8cc6281bdf8bdc1d16fd0a60c52efefc9059e073",
-  "size": 117593892
- },
- "storytold/pdfcraft/releases/download/v0.20.0/pdfcraft-0.20.0-linux-x86_64.deb": {
-  "control": "Package: pdfcraft\nVersion: 0.20.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 233804\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
-  "md5": "6a024b551a0b6895fcbc927dda222697",
-  "sha1": "5f9354abad909c862bf9a4fc7fd8068ba508d9b1",
-  "sha256": "366e234ff88cefb23dbb49579e3de59211c911841715e8b2d3ad07322e9dfa04",
-  "size": 120459898
- },
  "storytold/pdfcraft/releases/download/v0.21.0/pdfcraft-0.21.0-linux-aarch64.deb": {
   "control": "Package: pdfcraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 219184\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
   "md5": "c3304772e3b7f7fa1efd8e45dbc3753c",
@@ -1363,6 +1342,27 @@
   "sha1": "f9e1088cf07df1069f1a82dee5d09073828696ed",
   "sha256": "545db00c6481ccb26c17d7cf68e19f37a5d74c98a5234858fbce83c78316d420",
   "size": 164340416
+ },
+ "storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.deb": {
+  "control": "Package: pdfcraft\nVersion: 0.23.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 309747\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
+  "md5": "44026522f96585502263f2f2ffc186a8",
+  "sha1": "0d729431ddc7239b5a0fe8946102e1f0cde71ca2",
+  "sha256": "860ac4b9ab4130a949972b0ce185d8105947e5e5f310bf9c3892abeadf56e0df",
+  "size": 159685548
+ },
+ "storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-riscv64.deb": {
+  "control": "Package: pdfcraft\nVersion: 0.23.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 308946\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
+  "md5": "c90e686873afb61b905a645f0498ef90",
+  "sha1": "0d455a9456a6b031e0a139403012b07315ae053a",
+  "sha256": "3a3c665718cd669d81b16716f81cf8bee8a0c540a8b88aa79ee293b18ff85244",
+  "size": 162274716
+ },
+ "storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.deb": {
+  "control": "Package: pdfcraft\nVersion: 0.23.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 344266\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
+  "md5": "4566c68bfe0fa80f82c6a799e55cfe85",
+  "sha1": "7712e988832547b36493c8495a2f45dbde74ebe1",
+  "sha256": "3244bccf699ed7aef32fb80af7e4b5d6731fe54e5822a5d5bef8d416367a7223",
+  "size": 164338384
  },
  "storytold/photocraft/releases/download/v0.20.2/photocraft-0.20.2-linux-aarch64.deb": {
   "control": "Package: photocraft\nVersion: 0.20.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 211968\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
@@ -1679,27 +1679,6 @@
   "sha256": "c1b3a4a43eb2f1e3e90b92047a3e81fc14ee85278b5e8f0352480ac4655389b9",
   "size": 43793990
  },
- "storytold/vectorcraft/releases/download/v0.22.0/vectorcraft-0.22.0-linux-aarch64.deb": {
-  "control": "Package: vectorcraft\nVersion: 0.22.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 254670\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
-  "md5": "ccdd9dd7c7c9d374aecfbca9c2c507b3",
-  "sha1": "5e7df5924503493fbbd2d6136268d426a5dbee50",
-  "sha256": "f9f2891ae835a49b27a10219960cca27ffc40f75490729d2341d4934a80d6ecd",
-  "size": 142103064
- },
- "storytold/vectorcraft/releases/download/v0.22.0/vectorcraft-0.22.0-linux-riscv64.deb": {
-  "control": "Package: vectorcraft\nVersion: 0.22.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 252430\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
-  "md5": "22ca135207048948c39b9d1f00055db6",
-  "sha1": "1e7b78a96095755a0df040d97cb30c389b2c7e08",
-  "sha256": "13b8d9ef4dbdb41421533f876ec92bee6a0ccbf7fef0b8f99d9a952f5436e2a6",
-  "size": 143810194
- },
- "storytold/vectorcraft/releases/download/v0.22.0/vectorcraft-0.22.0-linux-x86_64.deb": {
-  "control": "Package: vectorcraft\nVersion: 0.22.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 280230\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
-  "md5": "838b5b75f9b101d3d861a93ff3984887",
-  "sha1": "bf8525d2bad44ea90c87bef92e0206370a8d54de",
-  "sha256": "0b26408056761e0d34512ad0ac071464da21358807f77a521d67ef4de3507c15",
-  "size": 146610762
- },
  "storytold/vectorcraft/releases/download/v0.23.0/vectorcraft-0.23.0-linux-aarch64.deb": {
   "control": "Package: vectorcraft\nVersion: 0.23.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 271845\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
   "md5": "b39ac795a7a5cb8563e3fe3601231199",
@@ -1783,6 +1762,27 @@
   "sha1": "9e2f0967cc6deb0ceae0a7ff7768b9a2cee17d3b",
   "sha256": "59c4a5a8b280051886dc2371f5224fb80e1a746c95914a66caf9ca08577667ec",
   "size": 232152206
+ },
+ "storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.deb": {
+  "control": "Package: vectorcraft\nVersion: 0.25.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 435206\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
+  "md5": "60df09ac7ecb7f2d5c56e7ce39344a2b",
+  "sha1": "825640754e046459ed22b8bc2dd4b7bfebe41a9d",
+  "sha256": "fe1825cacedac699e42570c31ac7d6ceae9cf79d64ffa899151199bbb70c2b9f",
+  "size": 224625484
+ },
+ "storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-riscv64.deb": {
+  "control": "Package: vectorcraft\nVersion: 0.25.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 435070\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
+  "md5": "e6d17d6b4c6b859fde984bd2a060d30a",
+  "sha1": "afefd308e6031b42dc1d341c34025a3f1c9cd4ab",
+  "sha256": "995949a4f083eca7f528c007ee6bea0b19fe1d55325ff1dafca66dc9ef3bbc68",
+  "size": 229514690
+ },
+ "storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.deb": {
+  "control": "Package: vectorcraft\nVersion: 0.25.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 491543\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
+  "md5": "3f633f2c64294e69157d860afa2f9447",
+  "sha1": "6f7c8007e80c463e663e512a05cec5ad95faa3b2",
+  "sha256": "17e8b85c3802245d0083a4a92664b59e315dc81cca6d2f0b5f6dffad30d8359d",
+  "size": 232208060
  },
  "storytold/wordcraft/releases/download/v0.15.2/wordcraft-0.15.2-linux-aarch64.deb": {
   "control": "Package: wordcraft\nVersion: 0.15.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 210781\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
