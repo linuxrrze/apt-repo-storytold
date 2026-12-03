@@ -1259,27 +1259,6 @@
   "sha256": "55d66a14f1900404165cac3ca38587d78b88c4422ca5a872f2220c7115ce2287",
   "size": 22575954
  },
- "storytold/pdfcraft/releases/download/v0.21.0/pdfcraft-0.21.0-linux-aarch64.deb": {
-  "control": "Package: pdfcraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 219184\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
-  "md5": "c3304772e3b7f7fa1efd8e45dbc3753c",
-  "sha1": "57466a50c1524cf0f0b600bdbb4c2f698ac9d504",
-  "sha256": "f5a0f70fac13cf7e1438d7a68215b553ccd655777b50453d54e52c8969026c76",
-  "size": 119043120
- },
- "storytold/pdfcraft/releases/download/v0.21.0/pdfcraft-0.21.0-linux-riscv64.deb": {
-  "control": "Package: pdfcraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 215871\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
-  "md5": "2bc0677ee4962f40c2790193d1ab6a04",
-  "sha1": "444890dbb12ed5e92ef7e3fea776d5ebdc6083da",
-  "sha256": "3faf7a5135ab544c8e02bc27e79424f2e0d626f3481da23dbb7c8bc0c575a35d",
-  "size": 119450512
- },
- "storytold/pdfcraft/releases/download/v0.21.0/pdfcraft-0.21.0-linux-x86_64.deb": {
-  "control": "Package: pdfcraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 237960\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
-  "md5": "767f9e0331332854f18003a461d31e96",
-  "sha1": "951027031145081c8afba9e8b281c8408c6aaf01",
-  "sha256": "c83f77076867c66b19e90b25ada0a81066856cfccf3545c2962b672d99d5c0e9",
-  "size": 122419744
- },
  "storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-linux-aarch64.deb": {
   "control": "Package: pdfcraft\nVersion: 0.21.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 219368\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
   "md5": "d19b79de37552ad02895b258698896d5",
@@ -1363,6 +1342,27 @@
   "sha1": "7712e988832547b36493c8495a2f45dbde74ebe1",
   "sha256": "3244bccf699ed7aef32fb80af7e4b5d6731fe54e5822a5d5bef8d416367a7223",
   "size": 164338384
+ },
+ "storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb": {
+  "control": "Package: pdfcraft\nVersion: 0.23.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 309803\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
+  "md5": "fc3cdf60b1f75d65a789147e757cb1f6",
+  "sha1": "d95eb8a95fbfc6bd4d746e4636bec3f6b626fc4f",
+  "sha256": "c517611dc792d00a3def4e4947e02758b741494972a1722a4e49d4520d1d66fc",
+  "size": 159680126
+ },
+ "storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.deb": {
+  "control": "Package: pdfcraft\nVersion: 0.23.2-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 309046\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
+  "md5": "ddc3bff73b266a17e33acd3ec34a0e85",
+  "sha1": "b07e6505a4495473fd7ad848043f8dde5c1e5bd2",
+  "sha256": "0fe3fdfde1d953fea6cf8af630682e7d7a556cacff722ebb84fbd6a7ad6ba4c6",
+  "size": 162349356
+ },
+ "storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb": {
+  "control": "Package: pdfcraft\nVersion: 0.23.2-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 344402\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
+  "md5": "dbeafb497e9c313061ed72e45fa342c1",
+  "sha1": "573fd2d7fd467ce92ec6fda7928c97eb516cdc2b",
+  "sha256": "a3bb94c645d0fa77fc948dacf21199bdd3fd9812f0d506268a97507635e344f8",
+  "size": 164427498
  },
  "storytold/photocraft/releases/download/v0.20.2/photocraft-0.20.2-linux-aarch64.deb": {
   "control": "Package: photocraft\nVersion: 0.20.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 211968\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
