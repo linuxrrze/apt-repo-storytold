@@ -1784,27 +1784,6 @@
   "sha256": "07be8e6ffd83860344ceccbfe59eec3f1c5cb47cd98b1a7ede49ee8bf22d0f26",
   "size": 232353668
  },
- "storytold/wordcraft/releases/download/v0.16.0/wordcraft-0.16.0-linux-aarch64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.16.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 211358\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "5d988f256d37c6ced572728337c2eac4",
-  "sha1": "1a50f15f0499769f2b91ee9db0e2b56e3eb75028",
-  "sha256": "0f20439a5b87d1fa8b7e71fed7f072942c53ff7b51175ea2ea56a51a87fea40e",
-  "size": 117276184
- },
- "storytold/wordcraft/releases/download/v0.16.0/wordcraft-0.16.0-linux-riscv64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.16.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 207894\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "31ddd349dd1b72f7e8c1a1f0c6a4f289",
-  "sha1": "ca5553f0e43b397a637c41320b643cd94168de41",
-  "sha256": "f7e4b151788f5fb8aff93e0469cb3acd25705653bb782ec0009b587a733ae906",
-  "size": 117896862
- },
- "storytold/wordcraft/releases/download/v0.16.0/wordcraft-0.16.0-linux-x86_64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.16.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 226134\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "5bf81ec393feb544ce10ab5fcc0610ea",
-  "sha1": "335bc6c09d0d3ad4a8283b3e94878df1b4d0decb",
-  "sha256": "dad1934238f4fcabe1e28200d3088559ed4bcd18026818262989b399c0b6c392",
-  "size": 119950464
- },
  "storytold/wordcraft/releases/download/v0.17.0/wordcraft-0.17.0-linux-aarch64.deb": {
   "control": "Package: wordcraft\nVersion: 0.17.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 211070\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
   "md5": "f911db8ca6831502fa6ed84006e178e1",
@@ -1888,5 +1867,26 @@
   "sha1": "db2736b4941327a5c7821416ab8cff0903dbf828",
   "sha256": "21af44335cd048d7b180b0eac4bed70a19f6c2091f4b9bdfdbb723bdb15afed0",
   "size": 169999950
+ },
+ "storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.20.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 326970\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "21a62cbd4784fe63b9349f6c6e12b537",
+  "sha1": "331351c8ca34068bdcad6b3d964b0010357f175f",
+  "sha256": "b2bd898cbb5481072f82c4e4d382531fbaed61dbbd81ce1d13c855687c13da2a",
+  "size": 165721112
+ },
+ "storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-riscv64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.20.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 324358\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "3b8994d678a3c02d94aeb6431fa1f836",
+  "sha1": "277f87622b220079f7fe0f5d0c2a31bf39b0f774",
+  "sha256": "5ada724cd98351d930e99dcb138f37a8c8dd0f12871099ce2f13d0f817af9e83",
+  "size": 168470064
+ },
+ "storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.20.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 355770\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "1fb68f7aa24d7e0c88480abb22b1f23b",
+  "sha1": "21693f8335282ceba0a87b215cb959436dde5997",
+  "sha256": "ad2def37f043bdc09309f11fb25dabace5e12a15ca23d0091be82ed6717f2c48",
+  "size": 170009724
  }
 }
