@@ -1364,27 +1364,6 @@
   "sha256": "a3bb94c645d0fa77fc948dacf21199bdd3fd9812f0d506268a97507635e344f8",
   "size": 164427498
  },
- "storytold/photocraft/releases/download/v0.21.0/photocraft-0.21.0-linux-aarch64.deb": {
-  "control": "Package: photocraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 219841\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
-  "md5": "c284b6e2233e90bc7d0b35e13b95c3cd",
-  "sha1": "3178418273f1e31d14a6e6727c4cda95cb756258",
-  "sha256": "589196e82802553a8a0828645d3693a7c39ece5fd849a258f362b4e8dc6102ce",
-  "size": 128806128
- },
- "storytold/photocraft/releases/download/v0.21.0/photocraft-0.21.0-linux-riscv64.deb": {
-  "control": "Package: photocraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 217753\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
-  "md5": "c5b64b85d41ace0f32175c2bc68adf74",
-  "sha1": "2e316b4eea9507dc4874b715a9e6ee5c4af2057c",
-  "sha256": "d0db4ade50f82382959fd44ba1c862ba520893b62352b505c70f763512fb2a5e",
-  "size": 130015286
- },
- "storytold/photocraft/releases/download/v0.21.0/photocraft-0.21.0-linux-x86_64.deb": {
-  "control": "Package: photocraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 242330\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
-  "md5": "aefb6baab3e04665b413f96e4af1b20b",
-  "sha1": "e239e3eefc504d2112367372728094d9f0d7df53",
-  "sha256": "64c3cd0621f2318ea31ddafd8d235c06731d3f2e2c39c1f206b3a7691ac4551d",
-  "size": 132555662
- },
  "storytold/photocraft/releases/download/v0.22.0/photocraft-0.22.0-linux-aarch64.deb": {
   "control": "Package: photocraft\nVersion: 0.22.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 231862\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
   "md5": "8e93aec4d8e6b537f74639cad8aca0dc",
@@ -1468,6 +1447,27 @@
   "sha1": "f9650f95e0f346a4e789a35f5d78e4f5cf4579da",
   "sha256": "9155a67c4e78673c0d014c0ef6a8023868eca8916c3f89b45cb31f2d1fdb221b",
   "size": 203075438
+ },
+ "storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-linux-aarch64.deb": {
+  "control": "Package: photocraft\nVersion: 0.24.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 371792\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
+  "md5": "539cfe90348e7d2eb9c4f01ac5df6d36",
+  "sha1": "0a258a0c29382b4de104d0389f8d0ced20ebef6a",
+  "sha256": "3b8b0f28b90c47e165bfd5cbd7bd2983fb60e212cfde2f8655a3be59146b93ac",
+  "size": 197611156
+ },
+ "storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-linux-riscv64.deb": {
+  "control": "Package: photocraft\nVersion: 0.24.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 371780\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
+  "md5": "e2542bbba7a50f5fa3f23ce69b5ee6f5",
+  "sha1": "22499ace1160de63b2a483ce9de184031ce8c805",
+  "sha256": "52ba214cc0c0df69c16c0032a00470d820f6ac0c07c1cb5f8eb166e50053c6b4",
+  "size": 201049298
+ },
+ "storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-linux-x86_64.deb": {
+  "control": "Package: photocraft\nVersion: 0.24.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: PhotoCraft maintainers <photocraft@storyteller.ai>\nInstalled-Size: 415329\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/photocraft\nDescription: Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner.",
+  "md5": "47c8a377bb741b6ae9a80ba9a8dffbe9",
+  "sha1": "2d5524f8cef6c6565ef7ac97eb2854623a51a862",
+  "sha256": "7c4e8656d61f568fd2395bec0e22f633c4b1d75780fe7795c6f589954e6fc46d",
+  "size": 203147712
  },
  "storytold/soundcraft/releases/download/v0.18.0/soundcraft-0.18.0-linux-aarch64.deb": {
   "control": "Package: soundcraft\nVersion: 0.18.0-1\nSection: sound\nPriority: optional\nArchitecture: arm64\nMaintainer: SoundCraft maintainers <soundcraft@storyteller.ai>\nInstalled-Size: 43477\nDepends: libc6 (>= 2.35), libgcc-s1, libasound2 | libasound2t64, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, pipewire-alsa | pulseaudio\nHomepage: https://getartcraft.com/apps/soundcraft\nDescription: Open-source, native digital audio workstation. Record, edit and mix\n multitrack audio and MIDI in Edit and Mix windows; built-in EQ, dynamics,\n reverb, delay and instruments; imports WAV, AIFF, FLAC, MP3 and MIDI.\n Includes soundcraft-cli, a headless editor, bounce tool and MCP server.",
