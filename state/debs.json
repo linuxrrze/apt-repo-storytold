@@ -734,27 +734,6 @@
   "sha256": "b14ea7e47d32d7445e0d107373528b619c49bccf3a9715e400b6f5632b5ee0d5",
   "size": 103839392
  },
- "storytold/figcraft/releases/download/v0.16.0/figcraft-0.16.0-linux-aarch64.deb": {
-  "control": "Package: figcraft\nVersion: 0.16.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 196552\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
-  "md5": "6a1cb818b98f1e8722e04552f77964c5",
-  "sha1": "742bab7b2d29f3aa700e654e61d59d8458013e69",
-  "sha256": "82ee055755e87172621b04099d85b5852cacebb1951929d8c08841b7c6a0e81a",
-  "size": 100541298
- },
- "storytold/figcraft/releases/download/v0.16.0/figcraft-0.16.0-linux-riscv64.deb": {
-  "control": "Package: figcraft\nVersion: 0.16.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 193432\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
-  "md5": "2dc7ca32073b57f226211c239420a878",
-  "sha1": "8c93a409ec3eaf47a1d779f133b6753023be5100",
-  "sha256": "35f6f30e25ac657ea1d3d328b95ca5b89ae77cc65af2677e5ce6343fb07b6863",
-  "size": 101050868
- },
- "storytold/figcraft/releases/download/v0.16.0/figcraft-0.16.0-linux-x86_64.deb": {
-  "control": "Package: figcraft\nVersion: 0.16.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 211318\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
-  "md5": "3c321b4be14571e692742b70ba4a8780",
-  "sha1": "a49a52f9edad54b590f5f2c6b4ea98ef14903521",
-  "sha256": "3c1562db15df3b2a9f60efb5694fc7627930e7545e8535400e643c6fe3b33011",
-  "size": 102970464
- },
  "storytold/figcraft/releases/download/v0.17.0/figcraft-0.17.0-linux-aarch64.deb": {
   "control": "Package: figcraft\nVersion: 0.17.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 197929\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
   "md5": "2dbd1dc5a00f06b0b8d4b8226c1f09d4",
@@ -838,6 +817,27 @@
   "sha1": "cfc0601cb55e5e359b9c8add6d8aa286ab218e36",
   "sha256": "17aeef0bff3105ae315d9f4b2ab793ab9dcb42cee6f634fae0c01073dc0216a5",
   "size": 119565488
+ },
+ "storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-aarch64.deb": {
+  "control": "Package: figcraft\nVersion: 0.20.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 246864\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
+  "md5": "25bdcab4a0a153bd0e23de3f7a80d17c",
+  "sha1": "280735b8a01b02fdb2d6facb065602626986fc96",
+  "sha256": "b63cd13b7318e1b3c6dde0a6c075ea407102c3b0bb949d3a1d88abe9b76433b9",
+  "size": 124241582
+ },
+ "storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-riscv64.deb": {
+  "control": "Package: figcraft\nVersion: 0.20.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 242996\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
+  "md5": "12f4babb28b7a7086db3a61282d9c3b9",
+  "sha1": "9f93868107a4c7cf05143977e5b02a924953e811",
+  "sha256": "3143130a12e1d5b55e4f603dafcd7595bfc423192f2df8ba5cff96890999cbd2",
+  "size": 126124272
+ },
+ "storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.deb": {
+  "control": "Package: figcraft\nVersion: 0.20.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 270132\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
+  "md5": "330f72129f93617d6afcd1d581ac68e4",
+  "sha1": "c8cbb283c2da0c652ded2e1f69dc72a359e6fc2d",
+  "sha256": "f828022e813801f990fc06b57f1392bb4cb12b0aeb11ba9a009c2be885701a98",
+  "size": 128617270
  },
  "storytold/filmcraft/releases/download/v0.18.0/filmcraft-0.18.0-linux-aarch64.deb": {
   "control": "Package: filmcraft\nVersion: 0.18.0-1\nSection: video\nPriority: optional\nArchitecture: arm64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 184272\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
@@ -1574,27 +1574,6 @@
   "sha256": "8e568993a46d357abe7f943f8584d239484828f070eb2dbc6ebc2f1d9f6c750e",
   "size": 30326376
  },
- "storytold/texturecraft/releases/download/v0.3.2/texturecraft-0.3.2-linux-aarch64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.3.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 68950\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "9e538a2edec4dc9864580318242e0970",
-  "sha1": "0f1afc03217c741d78d4cc7538835b0f681811b8",
-  "sha256": "f86174a290511caf65e09c861a417cc08e13ecabe7b3a63654b7696e71102033",
-  "size": 39727466
- },
- "storytold/texturecraft/releases/download/v0.3.2/texturecraft-0.3.2-linux-riscv64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.3.2-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 68206\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "7beaaedc5cec0a262f387d972a6c69d2",
-  "sha1": "278c094304d723a6efe624034d028a2cb463a11c",
-  "sha256": "8a5a8ccec4eed42503f540b208d1a35be0ce097a99f583dcaab0ce75a7042e11",
-  "size": 40452488
- },
- "storytold/texturecraft/releases/download/v0.3.2/texturecraft-0.3.2-linux-x86_64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.3.2-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 75496\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "dedba19a36992c8da102b6db4b1fe9e3",
-  "sha1": "4ee5ddd37cd93696f8449bd125dde0c2a9ab758a",
-  "sha256": "4502c4177ee1b2862e9b72068d4dbff4ba7079f291ff5ba0a6cd28d55617eb76",
-  "size": 40833194
- },
  "storytold/texturecraft/releases/download/v0.4.0/texturecraft-0.4.0-linux-aarch64.deb": {
   "control": "Package: texturecraft\nVersion: 0.4.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 70322\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
   "md5": "44b3b9b727f6c831d922196f328e0374",
@@ -1678,6 +1657,27 @@
   "sha1": "f2fe0212839a8db6d071a3a2d85cb155e691bba4",
   "sha256": "c1b3a4a43eb2f1e3e90b92047a3e81fc14ee85278b5e8f0352480ac4655389b9",
   "size": 43793990
+ },
+ "storytold/texturecraft/releases/download/v0.7.0/texturecraft-0.7.0-linux-aarch64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 126998\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "d9b29ef1878d20d032382e53b61d3067",
+  "sha1": "1a176a07c32e6aae338327bee46b3d000d290f91",
+  "sha256": "f9a07ce3b516876ba59b54dcd6a8de46e829879306d445fbd09c8d08a7297278",
+  "size": 68671500
+ },
+ "storytold/texturecraft/releases/download/v0.7.0/texturecraft-0.7.0-linux-riscv64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 126198\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "b20ac5f3ad04247ce5cc48f0d5b1dd19",
+  "sha1": "d802b8b488180629d07346cbbed4327db28aba38",
+  "sha256": "efbfc844bfccedb000fc5225cb9d34648445ed6681b963017513de19d4ff57dd",
+  "size": 70417672
+ },
+ "storytold/texturecraft/releases/download/v0.7.0/texturecraft-0.7.0-linux-x86_64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 144282\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "7c3b68fda9a15f258f5390d4de34f158",
+  "sha1": "ece3894156df559e1b40a691742e345bcbfb7167",
+  "sha256": "89151584233281f3ed5b74f8f04d56c96d76fa347fe2b2e08983b5a07477c427",
+  "size": 71194062
  },
  "storytold/vectorcraft/releases/download/v0.24.0/vectorcraft-0.24.0-linux-aarch64.deb": {
   "control": "Package: vectorcraft\nVersion: 0.24.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 277882\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
