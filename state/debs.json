@@ -839,27 +839,6 @@
   "sha256": "f828022e813801f990fc06b57f1392bb4cb12b0aeb11ba9a009c2be885701a98",
   "size": 128617270
  },
- "storytold/filmcraft/releases/download/v0.18.0/filmcraft-0.18.0-linux-aarch64.deb": {
-  "control": "Package: filmcraft\nVersion: 0.18.0-1\nSection: video\nPriority: optional\nArchitecture: arm64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 184272\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
-  "md5": "d6fd0ed696a29615e2fea54b4f88c0f3",
-  "sha1": "5390bfe47674b4b616dc1d721dcbf3fda4a086ef",
-  "sha256": "5619ba24b6b25f90786bff292b761da5d701ba2893f03ada3d20017d2e551423",
-  "size": 107423034
- },
- "storytold/filmcraft/releases/download/v0.18.0/filmcraft-0.18.0-linux-riscv64.deb": {
-  "control": "Package: filmcraft\nVersion: 0.18.0-1\nSection: video\nPriority: optional\nArchitecture: riscv64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 182224\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
-  "md5": "897376b99b75efe810fd26e8496e9b0d",
-  "sha1": "91bbc54c99b5df706d73957bced20b70133664a6",
-  "sha256": "2c1ce1e50697cc910370f5387a0589a6c3c25d602b199bfbb687787b3578c77f",
-  "size": 108091186
- },
- "storytold/filmcraft/releases/download/v0.18.0/filmcraft-0.18.0-linux-x86_64.deb": {
-  "control": "Package: filmcraft\nVersion: 0.18.0-1\nSection: video\nPriority: optional\nArchitecture: amd64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 200167\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
-  "md5": "1c324235019df688d5e58e62067a9a2b",
-  "sha1": "04d029328a23ee9dae22b538306529aa8eec8c61",
-  "sha256": "b2e55260bb7c6f0e1a9f6ffc13b6e36a1f241f43eae007b85c6c08421e258ce3",
-  "size": 109737406
- },
  "storytold/filmcraft/releases/download/v0.19.0/filmcraft-0.19.0-linux-aarch64.deb": {
   "control": "Package: filmcraft\nVersion: 0.19.0-1\nSection: video\nPriority: optional\nArchitecture: arm64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 185293\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
   "md5": "86aeabc718bb5a266ae4f8a923f9afb7",
@@ -943,6 +922,27 @@
   "sha1": "ecb15d6be3eba5e2f87b494fdcb5cd6e65175603",
   "sha256": "174305ce955fe9b7c8160488691f66d676ad22d25dd016d1915b3438b8f2dd71",
   "size": 123130378
+ },
+ "storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.deb": {
+  "control": "Package: filmcraft\nVersion: 0.21.1-1\nSection: video\nPriority: optional\nArchitecture: arm64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 208314\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
+  "md5": "d5a377de7d103e3c98c3abf890fce155",
+  "sha1": "ae0e5863308e75f684cb1fe6f8919d94053b066e",
+  "sha256": "1a232d78903eb30074a908ba59f9702d16f12e9a150defb48b533e0fa551f38e",
+  "size": 120121190
+ },
+ "storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-riscv64.deb": {
+  "control": "Package: filmcraft\nVersion: 0.21.1-1\nSection: video\nPriority: optional\nArchitecture: riscv64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 201398\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
+  "md5": "37338040c77cb5bd6ed4dfd7fe3e7e2f",
+  "sha1": "845792ab8127b7c6f5db3858b4de3934d2e9accb",
+  "sha256": "5189d01038c89119198a9ccd197abaa2de37b262711f360b4ee493693c2f8b83",
+  "size": 118281354
+ },
+ "storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.deb": {
+  "control": "Package: filmcraft\nVersion: 0.21.1-1\nSection: video\nPriority: optional\nArchitecture: amd64\nMaintainer: FilmCraft maintainers <filmcraft@storyteller.ai>\nInstalled-Size: 228626\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/filmcraft\nDescription: Open-source, native video editor: edit video, color and sound.\n Timeline editing with source and program monitors, color grading and scopes,\n effects and keyframes, titles and captions, audio mixing with loudness meters,\n and export; GPU compositing (wgpu).\n Includes filmcraft-cli, a headless command runner, MCP server and exporter.",
+  "md5": "75492deb43420b6ffdd6cff3219785f3",
+  "sha1": "9824a738834ae53604a4bd6ebde75d166272aab9",
+  "sha256": "3644393db48d52ce300378ccbae477dd05d0c939b7503cd63b2c588aba8cba81",
+  "size": 123171272
  },
  "storytold/gridcraft/releases/download/v0.17.0/gridcraft-0.17.0-linux-aarch64.deb": {
   "control": "Package: gridcraft\nVersion: 0.17.0-1\nSection: misc\nPriority: optional\nArchitecture: arm64\nMaintainer: GridCraft maintainers <gridcraft@storyteller.ai>\nInstalled-Size: 99823\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/gridcraft\nDescription: Open-source, native spreadsheet that works the way Excel users expect.\n Opens and saves .xlsx workbooks and CSV/TSV files; hundreds of worksheet\n functions; formatting, sorting, filtering and charts.\n Includes gridcraft-cli, a headless evaluator, converter and command runner.",
@@ -1154,27 +1154,6 @@
   "sha256": "e386b65f7a064eee76441aa1894fe41e5f840e783d3a0c7ed6b5c9638bbb7b85",
   "size": 134735976
  },
- "storytold/materialcraft/releases/download/v0.1.2/materialcraft-0.1.2-linux-aarch64.deb": {
-  "control": "Package: materialcraft\nVersion: 0.1.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 36535\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
-  "md5": "af0cf92df781f1aae4d1bc0feafdbd7f",
-  "sha1": "ce800d6817a2479f4afcd5bad7cae58256cc87b3",
-  "sha256": "ba55f9e5e20e66105b4419f7480a9f23307dce3ad95caa82a63933a02ed2d25c",
-  "size": 16512166
- },
- "storytold/materialcraft/releases/download/v0.1.2/materialcraft-0.1.2-linux-riscv64.deb": {
-  "control": "Package: materialcraft\nVersion: 0.1.2-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 35842\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
-  "md5": "1411815fd2bac861bc3d01389fb01905",
-  "sha1": "af36fd4453f237c0799239dde711cedd3294cc24",
-  "sha256": "8646bc98f256882407f77a1896a51a8188a687c6e948d518496e8c31c3998de6",
-  "size": 17047552
- },
- "storytold/materialcraft/releases/download/v0.1.2/materialcraft-0.1.2-linux-x86_64.deb": {
-  "control": "Package: materialcraft\nVersion: 0.1.2-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 41706\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
-  "md5": "69b183bcae271dbb93e4a9ab60c94c25",
-  "sha1": "3679d5c5c6f4976cb1e67dd665581bfdc66da50d",
-  "sha256": "5413394519872697415a9769dbe8a6d92183bb19ab184b685d4ad58d54189178",
-  "size": 17291890
- },
  "storytold/materialcraft/releases/download/v0.2.0/materialcraft-0.2.0-linux-aarch64.deb": {
   "control": "Package: materialcraft\nVersion: 0.2.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 36239\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
   "md5": "11b50c63a10dd46bdd91f0e3258acce7",
@@ -1258,6 +1237,27 @@
   "sha1": "72cc8f7ef2052a36f2f8192229060b794906dc4d",
   "sha256": "55d66a14f1900404165cac3ca38587d78b88c4422ca5a872f2220c7115ce2287",
   "size": 22575954
+ },
+ "storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-aarch64.deb": {
+  "control": "Package: materialcraft\nVersion: 0.5.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 143111\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
+  "md5": "9b4f08898e50cb1b2d4a5e23320842e5",
+  "sha1": "17a17b6441f757afa54896bd88d3e74de20b383c",
+  "sha256": "bd3490ea356838a6e97f25929b9924d46ae010ab129aa282a2e911aafe4b5d69",
+  "size": 87708504
+ },
+ "storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-riscv64.deb": {
+  "control": "Package: materialcraft\nVersion: 0.5.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 143143\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
+  "md5": "fd1acbfc418476960c185d018720abf8",
+  "sha1": "a1855eb0721115260d14f9c96e4da60e0777536e",
+  "sha256": "ba816fa9f66653c041619c3664c8f74c5d752280ebfd2c587a880260dc5758dc",
+  "size": 89629442
+ },
+ "storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-x86_64.deb": {
+  "control": "Package: materialcraft\nVersion: 0.5.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 159507\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
+  "md5": "24452e5a5d4d84221b670d56895a117c",
+  "sha1": "c26a6a3d0511fd397a81466d3e1fc91686fdfca5",
+  "sha256": "86ca2e9a3d1e040ed791ee696b4a3a332cb8c5592ad7310156691941a4e53d22",
+  "size": 89919198
  },
  "storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-linux-aarch64.deb": {
   "control": "Package: pdfcraft\nVersion: 0.21.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: PdfCraft maintainers <pdfcraft@storyteller.ai>\nInstalled-Size: 219368\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/pdfcraft\nDescription: Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server.",
@@ -1574,27 +1574,6 @@
   "sha256": "8e568993a46d357abe7f943f8584d239484828f070eb2dbc6ebc2f1d9f6c750e",
   "size": 30326376
  },
- "storytold/texturecraft/releases/download/v0.4.0/texturecraft-0.4.0-linux-aarch64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.4.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 70322\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "44b3b9b727f6c831d922196f328e0374",
-  "sha1": "60fe16a270bd8e9a1daec55c0892933a8fd79501",
-  "sha256": "670fa01b0c4c38d5131d51d36a1464307f24c05eb45db4c784a3824cad48ed04",
-  "size": 40368264
- },
- "storytold/texturecraft/releases/download/v0.4.0/texturecraft-0.4.0-linux-riscv64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.4.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 69578\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "d79f7894fbc5883aabeb2891104217f5",
-  "sha1": "71c7bfbef5bb079b331c7a31175b7a38e85834ec",
-  "sha256": "e290f31139df1475110dc3ef822753ee002d974bc6f2a3fda5cd5f724545e6aa",
-  "size": 41125060
- },
- "storytold/texturecraft/releases/download/v0.4.0/texturecraft-0.4.0-linux-x86_64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.4.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 77180\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "85a01840f09308c2bbd964f32da75923",
-  "sha1": "b36ec774ad6a4f5208c0e078c60382188342eb99",
-  "sha256": "72fd020026fef8f751fa396c4684e720b8bd45eac94834090297644df0042ee5",
-  "size": 41505622
- },
  "storytold/texturecraft/releases/download/v0.5.0/texturecraft-0.5.0-linux-aarch64.deb": {
   "control": "Package: texturecraft\nVersion: 0.5.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 73278\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
   "md5": "4d92880c437c854a9eede1adc2670ae1",
@@ -1678,6 +1657,27 @@
   "sha1": "ece3894156df559e1b40a691742e345bcbfb7167",
   "sha256": "89151584233281f3ed5b74f8f04d56c96d76fa347fe2b2e08983b5a07477c427",
   "size": 71194062
+ },
+ "storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-linux-aarch64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 127985\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "f8e9d600180f52bd637d91d1ca80de85",
+  "sha1": "5eec4b94617c1056280c7ee564427e6607c7846e",
+  "sha256": "d55572a44136db7458e7d87ae6bc53ab5f3ffab184e9dfe6edabc11abb1ae137",
+  "size": 69183784
+ },
+ "storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-linux-riscv64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 127116\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "30c03401a9ad3944e9e07279de9b71de",
+  "sha1": "39a4b647f1f6e0030fc087303106ab4478c2c8e0",
+  "sha256": "ecc40bddb9f8f48483f98ec51990d0e39b69b74b848fe4408c8450c9d57daa88",
+  "size": 70911496
+ },
+ "storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-linux-x86_64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 145374\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "b561fa21017a4fbad4b20510b279d180",
+  "sha1": "192fd3ff0b017c793700fb7191dc1409f85297fc",
+  "sha256": "11ad409023e6e68994713b225681f7774033b8d4c760d7779a2789fdbbbf46c6",
+  "size": 71700404
  },
  "storytold/vectorcraft/releases/download/v0.24.0/vectorcraft-0.24.0-linux-aarch64.deb": {
   "control": "Package: vectorcraft\nVersion: 0.24.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 277882\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
@@ -1784,27 +1784,6 @@
   "sha256": "07be8e6ffd83860344ceccbfe59eec3f1c5cb47cd98b1a7ede49ee8bf22d0f26",
   "size": 232353668
  },
- "storytold/wordcraft/releases/download/v0.17.0/wordcraft-0.17.0-linux-aarch64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.17.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 211070\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "f911db8ca6831502fa6ed84006e178e1",
-  "sha1": "d45458f559dcbeba5abc5a5d58e46ac0f0ec5d62",
-  "sha256": "a187fbb2d2def8b1a1fd512322cc53638859692b162786c27570f9f68131b8f8",
-  "size": 117130734
- },
- "storytold/wordcraft/releases/download/v0.17.0/wordcraft-0.17.0-linux-riscv64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.17.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 208630\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "bd10b47e5d0c4385e0bacdf7498b911a",
-  "sha1": "d3821237d46c2ba0cf564c5b5ad3e34844009da5",
-  "sha256": "fb16cc360af4cd6c296f91f95de5a4ded6796aa4b16017ad1c3add3ad629a47c",
-  "size": 118163448
- },
- "storytold/wordcraft/releases/download/v0.17.0/wordcraft-0.17.0-linux-x86_64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.17.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 225803\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "bf92cc21e356b465bb4301df4400435f",
-  "sha1": "114dbc068d57e094185d15871b9bc468a9bc5e7d",
-  "sha256": "2761056ab7ba9aa5ed49bf56fb98df6081767686ff70e5c1c3e79a0c54591cfb",
-  "size": 119804940
- },
  "storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-linux-aarch64.deb": {
   "control": "Package: wordcraft\nVersion: 0.18.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 211382\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
   "md5": "a96206addeaf12165854c1ca4433efa7",
@@ -1888,5 +1867,26 @@
   "sha1": "21693f8335282ceba0a87b215cb959436dde5997",
   "sha256": "ad2def37f043bdc09309f11fb25dabace5e12a15ca23d0091be82ed6717f2c48",
   "size": 170009724
+ },
+ "storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.20.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 336653\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "28e3aa462dd041f7fa6823cf7c55f9ea",
+  "sha1": "a392a7fc38a670318ea6723e9210f1760be1f874",
+  "sha256": "bf499d98ac2e2486ecfdaf667c83513866613281161d500c43fef46b3e9af9ba",
+  "size": 168957560
+ },
+ "storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.20.2-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 337649\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "fe2863d5729452ddbd94f81d69926bda",
+  "sha1": "63e053ef453c01fbdde8589e6494e8c1b5a752ea",
+  "sha256": "b964d5734371fd8d6e9db9a91ab2057e37223b937caffbfa4881d648a6cd4beb",
+  "size": 172554244
+ },
+ "storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.20.2-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 366254\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "b1864622242689eed05f8f24b6416153",
+  "sha1": "178bc5730123e11830c7674d3206a8f65e4773f0",
+  "sha256": "f35e9dce099a5cb04833e6f75356900244df3cdf803bb58602100db98916ccf5",
+  "size": 173239798
  }
 }
