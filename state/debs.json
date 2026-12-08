@@ -209,27 +209,6 @@
   "sha256": "642805540e9ba9bc92aea901e7020c0f30e0843752327f41af160c5dc79b1eba",
   "size": 92923668
  },
- "storytold/craft-anything/releases/download/v0.3.0/craft-anything-0.3.0-linux-aarch64.deb": {
-  "control": "Package: craft-anything\nVersion: 0.3.0-1\nSection: devel\nPriority: optional\nArchitecture: arm64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 115592\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
-  "md5": "69256279a0486cc25a3cadb41fcbd64a",
-  "sha1": "020171ce2ce9dad4e22e621f3c643007b9bc1231",
-  "sha256": "950ab82415209880e2d5c69462b2774d5d9e97ae531626635893321b0496f91d",
-  "size": 65663490
- },
- "storytold/craft-anything/releases/download/v0.3.0/craft-anything-0.3.0-linux-riscv64.deb": {
-  "control": "Package: craft-anything\nVersion: 0.3.0-1\nSection: devel\nPriority: optional\nArchitecture: riscv64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 114575\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
-  "md5": "b90c0d3a22480edd5491be2f742dc08c",
-  "sha1": "6a2f00c467d9b9d8dd037f973e0f7fe59869e712",
-  "sha256": "ea6320cf2a9f40a2d375812ad1ab4d91b90b7a5bd03cc3cac04e23161d40fd01",
-  "size": 66445052
- },
- "storytold/craft-anything/releases/download/v0.3.0/craft-anything-0.3.0-linux-x86_64.deb": {
-  "control": "Package: craft-anything\nVersion: 0.3.0-1\nSection: devel\nPriority: optional\nArchitecture: amd64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 128133\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
-  "md5": "06b71bb64e03c2292924b240d2a414e7",
-  "sha1": "37b4e4699deff745000fe465bd1a467cb4a6eeb0",
-  "sha256": "b0334b6105e936a9d5abb786ff4e3a8661ae0298f4d3564e09f1667bd984870d",
-  "size": 67638704
- },
  "storytold/craft-anything/releases/download/v0.4.0/craft-anything-0.4.0-linux-aarch64.deb": {
   "control": "Package: craft-anything\nVersion: 0.4.0-1\nSection: devel\nPriority: optional\nArchitecture: arm64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 118879\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
   "md5": "c1ed80a0ae8917903b5a5a5b34b5688c",
@@ -313,6 +292,27 @@
   "sha1": "31e4b9066b15cd2d1a071a1938f21528fbc199db",
   "sha256": "b9a4795a7c294bd266ad7e53d53d6f6761ac3d0207ee82d37b3c578463be8e4b",
   "size": 71411420
+ },
+ "storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-aarch64.deb": {
+  "control": "Package: craft-anything\nVersion: 0.7.0-1\nSection: devel\nPriority: optional\nArchitecture: arm64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 129340\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
+  "md5": "6d1be12f58adaead6a70f3be3b6990fd",
+  "sha1": "185802e857f9bf34f12077ee6ff743da103ead90",
+  "sha256": "28864e0ac46119ac9840aa0023dca4cffa911192df0f6feb47ae208df3460262",
+  "size": 72588450
+ },
+ "storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-riscv64.deb": {
+  "control": "Package: craft-anything\nVersion: 0.7.0-1\nSection: devel\nPriority: optional\nArchitecture: riscv64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 128099\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
+  "md5": "a7ac2318947150f21ab439177a340906",
+  "sha1": "b2f8114d755af2919b70aa7cd96d57cf964dfc8a",
+  "sha256": "9cc44a8815266cd08deb5d16ac14199beb09ab833370da2d957de675097daccc",
+  "size": 73431830
+ },
+ "storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.deb": {
+  "control": "Package: craft-anything\nVersion: 0.7.0-1\nSection: devel\nPriority: optional\nArchitecture: amd64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 145186\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
+  "md5": "389f0ea28b9ad832180c2843ed2021d1",
+  "sha1": "1b6122a7190ccd6a91208edd13aeef72afffaee2",
+  "sha256": "565658dd814e51b342c93af69190a303e72fe0941de11125b4614a39edeab4a6",
+  "size": 75222834
  },
  "storytold/craft-launcher/releases/download/v0.20.3/artcraft-launcher-0.20.3-linux-aarch64.deb": {
   "control": "Package: artcraft-launcher\nVersion: 0.20.3-1\nSection: utils\nPriority: optional\nArchitecture: arm64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 34186\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
@@ -1574,27 +1574,6 @@
   "sha256": "8e568993a46d357abe7f943f8584d239484828f070eb2dbc6ebc2f1d9f6c750e",
   "size": 30326376
  },
- "storytold/texturecraft/releases/download/v0.5.0/texturecraft-0.5.0-linux-aarch64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.5.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 73278\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "4d92880c437c854a9eede1adc2670ae1",
-  "sha1": "5378d05a2d0954d748d4720a1d7008083ec2e5fb",
-  "sha256": "98132ec7e32edbe038bad484003571f8333151478336b8d53091feed0a9876cf",
-  "size": 41970920
- },
- "storytold/texturecraft/releases/download/v0.5.0/texturecraft-0.5.0-linux-riscv64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.5.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 72326\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "0e7e91edb91ab8b415d010b1ee9bcf66",
-  "sha1": "2ac38089a7cfefa78ed0c27626c1565b48ef27d0",
-  "sha256": "1ac8fa1f3208773e90e8c73f24b7a50fcd69f7283873aee764925a46be4edf0e",
-  "size": 42610992
- },
- "storytold/texturecraft/releases/download/v0.5.0/texturecraft-0.5.0-linux-x86_64.deb": {
-  "control": "Package: texturecraft\nVersion: 0.5.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 80690\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
-  "md5": "50a45cae250455ac5f80bf834d63659f",
-  "sha1": "b8087a3f3602bafe088195f07c3e4849b289ef3b",
-  "sha256": "a9364709e78f479774669f118e732b73f51ba841193b4ffda7d5c02e141e6df6",
-  "size": 43209556
- },
  "storytold/texturecraft/releases/download/v0.6.0/texturecraft-0.6.0-linux-aarch64.deb": {
   "control": "Package: texturecraft\nVersion: 0.6.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 74339\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
   "md5": "5be3abff93624551bf4f28267c59aac0",
@@ -1678,6 +1657,27 @@
   "sha1": "192fd3ff0b017c793700fb7191dc1409f85297fc",
   "sha256": "11ad409023e6e68994713b225681f7774033b8d4c760d7779a2789fdbbbf46c6",
   "size": 71700404
+ },
+ "storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.2-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 127953\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "03f5bbca55b13b4031d7983959d33dbf",
+  "sha1": "734404038707fe58f60b54939eb651de80f368e5",
+  "sha256": "c9535cc87c1e11fd50a8cc9948e58a5068692a63ef08b3e14bbc1ed46a5d3fbf",
+  "size": 69179162
+ },
+ "storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-riscv64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.2-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 127125\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "b3f576600813630bcc5e414385c9d62e",
+  "sha1": "d4258d7aef42dc6a3f91668cb0e1f20f4f00dec3",
+  "sha256": "0b8c49772fba7bdac9ca88a7516b24c5f6abedf3d8e79492c992a04a4b5ba583",
+  "size": 70916218
+ },
+ "storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.deb": {
+  "control": "Package: texturecraft\nVersion: 0.7.2-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: TextureCraft maintainers <texturecraft@storyteller.ai>\nInstalled-Size: 145392\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/texturecraft\nDescription: Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner.",
+  "md5": "3550bb045f79415171fd2990d30cf340",
+  "sha1": "799b5d4be343b7bde998902b4332eee66af9adfb",
+  "sha256": "198b9adcbdc70ea8991660db4893c5c2d4713a11189210aa6184eb566cbbd579",
+  "size": 71704518
  },
  "storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-aarch64.deb": {
   "control": "Package: vectorcraft\nVersion: 0.24.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 279354\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
