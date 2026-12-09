@@ -314,27 +314,6 @@
   "sha256": "565658dd814e51b342c93af69190a303e72fe0941de11125b4614a39edeab4a6",
   "size": 75222834
  },
- "storytold/craft-launcher/releases/download/v0.20.4/artcraft-launcher-0.20.4-linux-aarch64.deb": {
-  "control": "Package: artcraft-launcher\nVersion: 0.20.4-1\nSection: utils\nPriority: optional\nArchitecture: arm64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 48340\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
-  "md5": "196c41b89d66f3612c50c406fd4595b1",
-  "sha1": "f5fd20622bff2cc0cb6551fcb44b247d1089e98d",
-  "sha256": "e1863b911b2472bfb6e51f62f2e95329cf74e52e30fba206616db18fdf5fabf2",
-  "size": 24684318
- },
- "storytold/craft-launcher/releases/download/v0.20.4/artcraft-launcher-0.20.4-linux-riscv64.deb": {
-  "control": "Package: artcraft-launcher\nVersion: 0.20.4-1\nSection: utils\nPriority: optional\nArchitecture: riscv64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 48591\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
-  "md5": "3e09d5c543bb17575ad8048e6b2c6d67",
-  "sha1": "cdb72154a4bc843533e2fdae2a49293f186050a7",
-  "sha256": "90444f1bc101b5edc3fc58c2ea30df4505887db1e333af2ee2c7a5e7e22fae81",
-  "size": 25704776
- },
- "storytold/craft-launcher/releases/download/v0.20.4/artcraft-launcher-0.20.4-linux-x86_64.deb": {
-  "control": "Package: artcraft-launcher\nVersion: 0.20.4-1\nSection: utils\nPriority: optional\nArchitecture: amd64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 54827\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
-  "md5": "44a26fa2314a3e511033be843c8f37ea",
-  "sha1": "a459eaa82e533969a1502ec5aa631f65bd635823",
-  "sha256": "c220b44df57a690c1d064b9cfb16839bb3229c9534052b888ddf2e232bff7ede",
-  "size": 25616098
- },
  "storytold/craft-launcher/releases/download/v0.20.5/artcraft-launcher-0.20.5-linux-aarch64.deb": {
   "control": "Package: artcraft-launcher\nVersion: 0.20.5-1\nSection: utils\nPriority: optional\nArchitecture: arm64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 48492\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
   "md5": "e1b387bd7b4c834ff440ed2d75494eef",
@@ -418,6 +397,27 @@
   "sha1": "293e04170c5756a37238ba14c0d19e0454a619a9",
   "sha256": "64e24e9d96c600ceb840f1172b0e8f2dc111310f91f9369f3f18a835e002b57a",
   "size": 25834266
+ },
+ "storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-linux-aarch64.deb": {
+  "control": "Package: artcraft-launcher\nVersion: 0.20.9-1\nSection: utils\nPriority: optional\nArchitecture: arm64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 48644\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
+  "md5": "742dda02ef8b080812d6e5f0ddc63090",
+  "sha1": "0811a77a4b4cacd11d6a6c0b82bb3a4a11265459",
+  "sha256": "22af8a97aff8ccdc24ff87c81bc2790a39471b6971bec2370a6355a2173c9727",
+  "size": 24894874
+ },
+ "storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-linux-riscv64.deb": {
+  "control": "Package: artcraft-launcher\nVersion: 0.20.9-1\nSection: utils\nPriority: optional\nArchitecture: riscv64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 48880\nDepends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
+  "md5": "bbc4218453e3328c4284699b707aff0b",
+  "sha1": "84131fd95fe9f2d21dd2c8364d72af3349b3670b",
+  "sha256": "4a563578e232fd7d192ce2581c4b1f3e3552d0467721387d58bcbd39b5eb3d8b",
+  "size": 25915650
+ },
+ "storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-linux-x86_64.deb": {
+  "control": "Package: artcraft-launcher\nVersion: 0.20.9-1\nSection: utils\nPriority: optional\nArchitecture: amd64\nMaintainer: ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>\nInstalled-Size: 55155\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://github.com/storytold/craft-launcher\nDescription: Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray.",
+  "md5": "a0dcdf75c8817120c10c68dfdd393fa1",
+  "sha1": "dcc4a39cb36e1b81cce637ea256616d90a6bf73f",
+  "sha256": "e286e90bb27712c6897630bf9f29cc41e7d708d9965152f3ca8cb6353d606678",
+  "size": 25834590
  },
  "storytold/deckcraft/releases/download/v0.17.0/deckcraft-0.17.0-linux-aarch64.deb": {
   "control": "Package: deckcraft\nVersion: 0.17.0-1\nSection: editors\nPriority: optional\nArchitecture: arm64\nMaintainer: DeckCraft maintainers <deckcraft@storyteller.ai>\nInstalled-Size: 196456\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libasound2 | libasound2t64, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/deckcraft\nDescription: Open-source, native presentation app that works the way PowerPoint users\n expect. Themes, layouts, shapes, pictures, tables, charts, transitions and\n animations; opens and saves PowerPoint (.pptx) files; full-screen slide show\n with presenter view; GPU rendering (wgpu).\n Includes deckcraft-cli, a headless renderer and command runner.",
@@ -1784,27 +1784,6 @@
   "sha256": "5f6833ad9c996fb77666905ea4dc7ac757a5915ad7a0992646601720d63e4ec4",
   "size": 253279860
  },
- "storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-linux-aarch64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.18.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 211382\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "a96206addeaf12165854c1ca4433efa7",
-  "sha1": "b7ca0db12fc4e16f298afad2a8fba34024eceb0f",
-  "sha256": "a6e7558d9b9c436c9b71df746af2bb36d8e498452af65115d17fddeeb28a9522",
-  "size": 117324704
- },
- "storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-linux-riscv64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.18.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 209018\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "0bb981a2b7a3f94dd31085b541f0b778",
-  "sha1": "6de5ac8593cdd99bb938089ed7e7b7da63359380",
-  "sha256": "e0500511c9a3d0d13718649aa4180fae193520da57759c7219926cfc54340576",
-  "size": 118409216
- },
- "storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-linux-x86_64.deb": {
-  "control": "Package: wordcraft\nVersion: 0.18.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 226145\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
-  "md5": "b67de869311f65560cf4029abecb7623",
-  "sha1": "f3660e4b1be9a63825e3eb8dd2a7dbdabd2d7cf6",
-  "sha256": "9b557161ded7b5973112c8c21f600fe0b0110c1a4d3151184485733c96f87e19",
-  "size": 120018580
- },
  "storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-aarch64.deb": {
   "control": "Package: wordcraft\nVersion: 0.19.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 242035\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
   "md5": "2db53006cd36e937be9af260befc40a0",
@@ -1888,5 +1867,26 @@
   "sha1": "178bc5730123e11830c7674d3206a8f65e4773f0",
   "sha256": "f35e9dce099a5cb04833e6f75356900244df3cdf803bb58602100db98916ccf5",
   "size": 173239798
+ },
+ "storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-aarch64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 344106\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "9b245bfc8f97f9eaacec1c0330f4731d",
+  "sha1": "a5a2fd1d706bb963d6d04a3dc77f83e7e1e5a735",
+  "sha256": "177524477194e1e3fdde9e864fc120e6a65eee06c33d57f67c85374c37db8722",
+  "size": 172255064
+ },
+ "storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-riscv64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 344814\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "f2849bc812d549dd22192ea8aa2641a9",
+  "sha1": "59e7b30ce7d9e517aa47e92f2631cacb9d8d052d",
+  "sha256": "0442748d6eb2aafcdd9e877fb84635920c7bdd9478667c519968f120d117d2b4",
+  "size": 175747860
+ },
+ "storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.deb": {
+  "control": "Package: wordcraft\nVersion: 0.21.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 374297\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
+  "md5": "e58143ef16b42cf5ca4436d2fa5b7f76",
+  "sha1": "914ba15f01f654edf6d1178ad062f9f943deff60",
+  "sha256": "139cc656e75fb1a4c945dece297877d0c24c09138f58e58a0431965ff4b7b356",
+  "size": 176692880
  }
 }
