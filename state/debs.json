@@ -1049,27 +1049,6 @@
   "sha256": "d1ef4643993a770c53bb9b884550dd991c79ba7e8f41174750b8769c6c062958",
   "size": 64781604
  },
- "storytold/lightcraft/releases/download/v0.19.0/lightcraft-0.19.0-linux-aarch64.deb": {
-  "control": "Package: lightcraft\nVersion: 0.19.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: LightCraft maintainers <lightcraft@storyteller.ai>\nInstalled-Size: 221575\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/lightcraft\nDescription: Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner.",
-  "md5": "1527a4a44d03fcfeb719c8337d7cc85e",
-  "sha1": "7f77d4640f3491c6b01a3a52062ace22447e97be",
-  "sha256": "ce0a38ef25a12f757a6ce0b0f66b17d71b2d18a04cc53bb1427261758e5352a9",
-  "size": 119263526
- },
- "storytold/lightcraft/releases/download/v0.19.0/lightcraft-0.19.0-linux-riscv64.deb": {
-  "control": "Package: lightcraft\nVersion: 0.19.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: LightCraft maintainers <lightcraft@storyteller.ai>\nInstalled-Size: 218086\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/lightcraft\nDescription: Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner.",
-  "md5": "fba70d33e2df045793d2be00b2371618",
-  "sha1": "48eb59349dd3a8430165ff0bbbc26ef5b64bbab6",
-  "sha256": "fbc3c9cb4db2e14f8fbc5b14cabe277366baa5a9b4cbf780b1ed3544f5aefa37",
-  "size": 120226266
- },
- "storytold/lightcraft/releases/download/v0.19.0/lightcraft-0.19.0-linux-x86_64.deb": {
-  "control": "Package: lightcraft\nVersion: 0.19.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: LightCraft maintainers <lightcraft@storyteller.ai>\nInstalled-Size: 244063\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/lightcraft\nDescription: Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner.",
-  "md5": "7165516641888e71126922dbbb027fde",
-  "sha1": "d467d5bedd4bb4ab1b2148edfa51931d151e10ac",
-  "sha256": "5186f8f346bedd63c64f064cb8b104839037d4a7de43870790d0bdee101be270",
-  "size": 123845178
- },
  "storytold/lightcraft/releases/download/v0.20.0/lightcraft-0.20.0-linux-aarch64.deb": {
   "control": "Package: lightcraft\nVersion: 0.20.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: LightCraft maintainers <lightcraft@storyteller.ai>\nInstalled-Size: 221835\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/lightcraft\nDescription: Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner.",
   "md5": "f335a7c8c5092d1c566530f2b8e5d264",
@@ -1153,6 +1132,27 @@
   "sha1": "0e27b725c6a26b70261a2c0c742dac08280826d6",
   "sha256": "e386b65f7a064eee76441aa1894fe41e5f840e783d3a0c7ed6b5c9638bbb7b85",
   "size": 134735976
+ },
+ "storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.deb": {
+  "control": "Package: lightcraft\nVersion: 0.23.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: LightCraft maintainers <lightcraft@storyteller.ai>\nInstalled-Size: 315269\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/lightcraft\nDescription: Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner.",
+  "md5": "dde6474eea8f40d4a8d41bfc9d9673e3",
+  "sha1": "3b09cc755736d87e57ead6ef252164a2e0a4020e",
+  "sha256": "543e329146c0245fef672903a57ffa4b610bc8a80d6e78bc69d7f6b40b465f5f",
+  "size": 156002998
+ },
+ "storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-riscv64.deb": {
+  "control": "Package: lightcraft\nVersion: 0.23.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: LightCraft maintainers <lightcraft@storyteller.ai>\nInstalled-Size: 311085\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/lightcraft\nDescription: Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner.",
+  "md5": "781e6f900119b3e6586e1c262278f893",
+  "sha1": "b220233fdd3652fa14cf0191095af7e1d2a3ee77",
+  "sha256": "18bd9fb8a1d3a3a730e9c7db5ae1b9893a02bd295fbd5b20173a6c814251a558",
+  "size": 158607240
+ },
+ "storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.deb": {
+  "control": "Package: lightcraft\nVersion: 0.23.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: LightCraft maintainers <lightcraft@storyteller.ai>\nInstalled-Size: 350964\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/lightcraft\nDescription: Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner.",
+  "md5": "260831c75be778ac8046f3445731d6fe",
+  "sha1": "2c3d7ee332d7ec7f3c078d16f6a8ce2b6de59744",
+  "sha256": "575d446fdb6901d8e2adc28fb3f14ccce2f277ce2ce6f70b307b816d3e16f1e7",
+  "size": 163195062
  },
  "storytold/materialcraft/releases/download/v0.2.0/materialcraft-0.2.0-linux-aarch64.deb": {
   "control": "Package: materialcraft\nVersion: 0.2.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: MaterialCraft maintainers <materialcraft@storyteller.ai>\nInstalled-Size: 36239\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/materialcraft\nDescription: Open-source, native node-based procedural material designer. Builds tileable PBR\n materials from noises, patterns and filters in a node graph with live 2D and 3D\n previews, and exports texture maps for game engines.\n Includes materialcraft-cli, a headless graph cooker and command runner.",
