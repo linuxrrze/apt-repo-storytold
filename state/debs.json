@@ -104,27 +104,6 @@
   "sha256": "91b3d69c2e707b60c4cad6c14eca6b3dc8bf62570738cdf10f0acbe3570b74a2",
   "size": 49873314
  },
- "storytold/cadcraft/releases/download/v0.18.0/cadcraft-0.18.0-linux-aarch64.deb": {
-  "control": "Package: cadcraft\nVersion: 0.18.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: CADCraft maintainers <cadcraft@storyteller.ai>\nInstalled-Size: 141591\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/cadcraft\nDescription: Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner.",
-  "md5": "65feb15553535742c85ef87451a05041",
-  "sha1": "ece648c3e13c3af20870b8159bc33a59f1560eb1",
-  "sha256": "3442d9960e51bd6e38fddf1fbf4ca60cb92835e095793356fd96c208b1b5cf0b",
-  "size": 73835138
- },
- "storytold/cadcraft/releases/download/v0.18.0/cadcraft-0.18.0-linux-riscv64.deb": {
-  "control": "Package: cadcraft\nVersion: 0.18.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: CADCraft maintainers <cadcraft@storyteller.ai>\nInstalled-Size: 139263\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/cadcraft\nDescription: Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner.",
-  "md5": "666099943d527f3617c9594130a721ab",
-  "sha1": "bd6f858caa3ef114292cc025ecd3a5cb595ffc99",
-  "sha256": "46caa29f618712ca8498087db9b6de22d9686eab9b0a988002cae04ed143937a",
-  "size": 74583638
- },
- "storytold/cadcraft/releases/download/v0.18.0/cadcraft-0.18.0-linux-x86_64.deb": {
-  "control": "Package: cadcraft\nVersion: 0.18.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: CADCraft maintainers <cadcraft@storyteller.ai>\nInstalled-Size: 155141\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/cadcraft\nDescription: Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner.",
-  "md5": "458398a1100674846f90786b72756378",
-  "sha1": "a35ceb1fcde18c2fe234450be52684d109e755d3",
-  "sha256": "8260e2ae3df12e2ad9aa3e99513d46f65e839d0c9bdd39eadbb085d19179a851",
-  "size": 76139420
- },
  "storytold/cadcraft/releases/download/v0.19.0/cadcraft-0.19.0-linux-aarch64.deb": {
   "control": "Package: cadcraft\nVersion: 0.19.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: CADCraft maintainers <cadcraft@storyteller.ai>\nInstalled-Size: 142271\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/cadcraft\nDescription: Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner.",
   "md5": "071c4d6f462dfc250ad6a16c10b8d3f1",
@@ -208,6 +187,27 @@
   "sha1": "5405d97a04f805f15a16ab7cc4401c95fd3aa586",
   "sha256": "642805540e9ba9bc92aea901e7020c0f30e0843752327f41af160c5dc79b1eba",
   "size": 92923668
+ },
+ "storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-aarch64.deb": {
+  "control": "Package: cadcraft\nVersion: 0.22.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: CADCraft maintainers <cadcraft@storyteller.ai>\nInstalled-Size: 191142\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/cadcraft\nDescription: Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner.",
+  "md5": "bc3bad8710dd0440191adb2b7c991871",
+  "sha1": "0270ba28e4fc27012009172772183e8ac6f4234b",
+  "sha256": "08105000322712bd32e89a33484daff600e9c5625b824eb7b3e20b18005afbe0",
+  "size": 95718054
+ },
+ "storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-riscv64.deb": {
+  "control": "Package: cadcraft\nVersion: 0.22.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: CADCraft maintainers <cadcraft@storyteller.ai>\nInstalled-Size: 188414\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/cadcraft\nDescription: Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner.",
+  "md5": "3f3694f320140115890fb904486f7c49",
+  "sha1": "869bc956d3cbc580761c5c2164233a9d88687c45",
+  "sha256": "e47b1a1369d88dadd2f5d624473e87bc5301bcbfc100585b26b1bd5e3b3afb62",
+  "size": 97062668
+ },
+ "storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.deb": {
+  "control": "Package: cadcraft\nVersion: 0.22.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: CADCraft maintainers <cadcraft@storyteller.ai>\nInstalled-Size: 211139\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/cadcraft\nDescription: Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner.",
+  "md5": "d31246ca2f657ce4c5431d111d3a1996",
+  "sha1": "e80d6cf926154e8397f97e11c04c121d1fb9df2a",
+  "sha256": "1c3a0efad21aee1c34815b8d701451ccc146413ccb59727171ec4b1afa394c03",
+  "size": 98959398
  },
  "storytold/craft-anything/releases/download/v0.4.0/craft-anything-0.4.0-linux-aarch64.deb": {
   "control": "Package: craft-anything\nVersion: 0.4.0-1\nSection: devel\nPriority: optional\nArchitecture: arm64\nMaintainer: Craft Anything maintainers <craft-anything@storyteller.ai>\nInstalled-Size: 118879\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/craft-anything\nDescription: Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server.",
