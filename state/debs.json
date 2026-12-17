@@ -944,6 +944,20 @@
   "sha256": "3644393db48d52ce300378ccbae477dd05d0c939b7503cd63b2c588aba8cba81",
   "size": 123171272
  },
+ "storytold/fontcraft/releases/download/v0.1.0/fontcraft-0.1.0-linux-aarch64.deb": {
+  "control": "Package: fontcraft\nVersion: 0.1.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: FontCraft maintainers <fontcraft@storyteller.ai>\nInstalled-Size: 91409\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://github.com/storytold/fontcraft\nDescription: Open-source, native font manager: browse the fonts on your system, install\n fonts from the Google Fonts and Noto collections, and activate or deactivate\n them for your apps.",
+  "md5": "de73af6e5d5aec08b687ea2e54682ed7",
+  "sha1": "1cfc230aac9fed94f193c4b1e50b7f7258b28876",
+  "sha256": "5d288496dd8835b18bba8f5b234caf12810626ce91c1a56699a0021ba8698205",
+  "size": 43522870
+ },
+ "storytold/fontcraft/releases/download/v0.1.0/fontcraft-0.1.0-linux-x86_64.deb": {
+  "control": "Package: fontcraft\nVersion: 0.1.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: FontCraft maintainers <fontcraft@storyteller.ai>\nInstalled-Size: 102506\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://github.com/storytold/fontcraft\nDescription: Open-source, native font manager: browse the fonts on your system, install\n fonts from the Google Fonts and Noto collections, and activate or deactivate\n them for your apps.",
+  "md5": "b62a27e058bfa89a1db382bfa26fc2cf",
+  "sha1": "9a923704a2738acd2aece95cd18de6f59b141d90",
+  "sha256": "18b10fd59728a5ecaad31224693bab53cbcdabdec89971e3d64ae705c4d09104",
+  "size": 44722350
+ },
  "storytold/gridcraft/releases/download/v0.17.0/gridcraft-0.17.0-linux-aarch64.deb": {
   "control": "Package: gridcraft\nVersion: 0.17.0-1\nSection: misc\nPriority: optional\nArchitecture: arm64\nMaintainer: GridCraft maintainers <gridcraft@storyteller.ai>\nInstalled-Size: 99823\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/gridcraft\nDescription: Open-source, native spreadsheet that works the way Excel users expect.\n Opens and saves .xlsx workbooks and CSV/TSV files; hundreds of worksheet\n functions; formatting, sorting, filtering and charts.\n Includes gridcraft-cli, a headless evaluator, converter and command runner.",
   "md5": "b22fe99a7d5c49592353078da12b6963",
