@@ -629,27 +629,6 @@
   "sha256": "af2cdd5a457ec400c3917e82d43c8867d5f40cd67a82ebc870ee3eb3eb7024bb",
   "size": 187133188
  },
- "storytold/effectcraft/releases/download/v0.23.1/effectcraft-0.23.1-linux-aarch64.deb": {
-  "control": "Package: effectcraft\nVersion: 0.23.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: EffectCraft maintainers <effectcraft@storyteller.ai>\nInstalled-Size: 169875\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/effectcraft\nDescription: Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server.",
-  "md5": "3ea1d6a75c0db45cb9b560a5a0afe341",
-  "sha1": "3980d805454d00648e085f7a4c0bf848abc55ce4",
-  "sha256": "5922f3e252b63cb262cbb75e26e2ca83d3625223a80027696f1d3614fb622aab",
-  "size": 79344396
- },
- "storytold/effectcraft/releases/download/v0.23.1/effectcraft-0.23.1-linux-riscv64.deb": {
-  "control": "Package: effectcraft\nVersion: 0.23.1-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: EffectCraft maintainers <effectcraft@storyteller.ai>\nInstalled-Size: 166890\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/effectcraft\nDescription: Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server.",
-  "md5": "b66094a0f63ab8f758c625abfa72097a",
-  "sha1": "776441b23616192e2345aeea17bbeb9dec107415",
-  "sha256": "6d688e923663894ee7cd74b96d9f732788b6e324f1ba2adb38d2e41d9f5b8a77",
-  "size": 80629444
- },
- "storytold/effectcraft/releases/download/v0.23.1/effectcraft-0.23.1-linux-x86_64.deb": {
-  "control": "Package: effectcraft\nVersion: 0.23.1-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: EffectCraft maintainers <effectcraft@storyteller.ai>\nInstalled-Size: 196648\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/effectcraft\nDescription: Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server.",
-  "md5": "052c354576a32cbb9ffbe41ab018f889",
-  "sha1": "16c6b12b39c3fd014dcd5b2af4bd703ae4c85fd9",
-  "sha256": "9cef6ac57ce3d34437762886696a031158f0a5f49120bd90f1ab9c5d4d91c2d2",
-  "size": 83263308
- },
  "storytold/effectcraft/releases/download/v0.24.0/effectcraft-0.24.0-linux-aarch64.deb": {
   "control": "Package: effectcraft\nVersion: 0.24.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: EffectCraft maintainers <effectcraft@storyteller.ai>\nInstalled-Size: 170339\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/effectcraft\nDescription: Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server.",
   "md5": "b88f57d77b72dddf2e54fc04a0a55822",
@@ -733,6 +712,27 @@
   "sha1": "6f300f7590ecaf822c0607701e579e9f5352e263",
   "sha256": "b14ea7e47d32d7445e0d107373528b619c49bccf3a9715e400b6f5632b5ee0d5",
   "size": 103839392
+ },
+ "storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-aarch64.deb": {
+  "control": "Package: effectcraft\nVersion: 0.27.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: EffectCraft maintainers <effectcraft@storyteller.ai>\nInstalled-Size: 237030\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/effectcraft\nDescription: Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server.",
+  "md5": "85db0c3b2c316a1e7f46584cd8cd558b",
+  "sha1": "d1ce20e44effed8ea8a6bef54fec9e2a8ad5a6c2",
+  "sha256": "33e9023f6de8a64b43cd897b849ae9b5bdec19e798e9bb5dd1fcd8e0273dbe24",
+  "size": 114109282
+ },
+ "storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-riscv64.deb": {
+  "control": "Package: effectcraft\nVersion: 0.27.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: EffectCraft maintainers <effectcraft@storyteller.ai>\nInstalled-Size: 233153\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/effectcraft\nDescription: Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server.",
+  "md5": "94ddb428ef8752288431f3c11cf52b71",
+  "sha1": "1e292cb1b3f140c46ceaa225fec43527003b7503",
+  "sha256": "6f58c371e624386cc9dd057bec59a0fc0fbedd1ada30697efa5be1f0a1a2a494",
+  "size": 116264898
+ },
+ "storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-x86_64.deb": {
+  "control": "Package: effectcraft\nVersion: 0.27.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: EffectCraft maintainers <effectcraft@storyteller.ai>\nInstalled-Size: 273183\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/effectcraft\nDescription: Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server.",
+  "md5": "25d72f001dcd9efdfd85284abf0631d2",
+  "sha1": "842429b6f6417993befc653e9a63288c273e8ebc",
+  "sha256": "b7a3384797d7a171d6c743e4ca3ea17191b3c0589163faa3d277b69c812a2897",
+  "size": 119358140
  },
  "storytold/figcraft/releases/download/v0.18.0/figcraft-0.18.0-linux-aarch64.deb": {
   "control": "Package: figcraft\nVersion: 0.18.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: FigCraft maintainers <figcraft@storyteller.ai>\nInstalled-Size: 197857\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1\nRecommends: mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/figcraft\nDescription: Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu).",
