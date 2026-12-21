@@ -1693,27 +1693,6 @@
   "sha256": "88fbae93d45e94eb7844858d60e4061cbb8d5c1255bacba45a2237b0fb3a8127",
   "size": 72881054
  },
- "storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.deb": {
-  "control": "Package: vectorcraft\nVersion: 0.25.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 435042\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
-  "md5": "af8b3baf34f44e19dd7c1ad32284c9ad",
-  "sha1": "e9e826b6f7090534815ac6f35707139f427f91ea",
-  "sha256": "a29f655f2461bd130c0f20bb00c8445f82f35cc8cf6b1ff65f67fca6d2859bf3",
-  "size": 224595370
- },
- "storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-riscv64.deb": {
-  "control": "Package: vectorcraft\nVersion: 0.25.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 434974\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
-  "md5": "f845361cad85990bd7963b8bd8310fe7",
-  "sha1": "5302592bc54c321100e98822004c8f539c825dc2",
-  "sha256": "419e27e2056d2dcdf90b8a5a496dfd4c351bddd870df4fd1889da1accc54cf77",
-  "size": 229457720
- },
- "storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.deb": {
-  "control": "Package: vectorcraft\nVersion: 0.25.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 491449\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
-  "md5": "d43ef2028410d21500d9af08893a033a",
-  "sha1": "9e2f0967cc6deb0ceae0a7ff7768b9a2cee17d3b",
-  "sha256": "59c4a5a8b280051886dc2371f5224fb80e1a746c95914a66caf9ca08577667ec",
-  "size": 232152206
- },
  "storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.deb": {
   "control": "Package: vectorcraft\nVersion: 0.25.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 435206\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
   "md5": "60df09ac7ecb7f2d5c56e7ce39344a2b",
@@ -1797,6 +1776,27 @@
   "sha1": "bd7d71ab05f3bf8b616afacab0a2d8f1f706a369",
   "sha256": "abcbbea108874d4fc34b8d4523bde3cdced0f2d8215ea50a824e70455da66513",
   "size": 289289546
+ },
+ "storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-aarch64.deb": {
+  "control": "Package: vectorcraft\nVersion: 0.27.0-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 535096\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
+  "md5": "9d85b08dfb280da75caa2d8a180300bc",
+  "sha1": "f840ceb4f20fb9919831755546b78a9b023b6554",
+  "sha256": "1ab83883aa1131db5e2a906f6b7ea94af156c20db623b2406058a86f2f4c854c",
+  "size": 252412544
+ },
+ "storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-riscv64.deb": {
+  "control": "Package: vectorcraft\nVersion: 0.27.0-1\nSection: graphics\nPriority: optional\nArchitecture: riscv64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 538131\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
+  "md5": "b62b30be907630810b101f512113ad24",
+  "sha1": "e1f28c3d2084e2554d7f388d71bff5ab289d5dbf",
+  "sha256": "fa1258aa2a4616151615330a370497847a175f2794ef531285b57d1d857c7d80",
+  "size": 260040320
+ },
+ "storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-x86_64.deb": {
+  "control": "Package: vectorcraft\nVersion: 0.27.0-1\nSection: graphics\nPriority: optional\nArchitecture: amd64\nMaintainer: VectorCraft maintainers <vectorcraft@storyteller.ai>\nInstalled-Size: 606196\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal\nHomepage: https://getartcraft.com/apps/vectorcraft\nDescription: Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner.",
+  "md5": "4864b77c8e6f6bc21794ec45a94f080f",
+  "sha1": "8e53f718f16c1b54b72b6a43b66c90161fc6a2b0",
+  "sha256": "b28a7715ff9730a5d4adc983b630846291c28f6e23bd74f4429fcb617832f483",
+  "size": 263028970
  },
  "storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-aarch64.deb": {
   "control": "Package: wordcraft\nVersion: 0.19.1-1\nSection: graphics\nPriority: optional\nArchitecture: arm64\nMaintainer: WordCraft maintainers <wordcraft@storyteller.ai>\nInstalled-Size: 242035\nDepends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1\nRecommends: libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, espeak-ng | speech-dispatcher\nHomepage: https://getartcraft.com/apps/wordcraft\nDescription: Open-source, native word processor that works the way Word users expect.\n The ribbon, styles, tables, track changes, references and mail merge; reads\n and writes .docx, opens .odt, .rtf, .html, .md and .txt, and exports PDF.\n Includes wordcraft-cli, a headless converter and command runner.",
